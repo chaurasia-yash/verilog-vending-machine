@@ -1,0 +1,171 @@
+$date
+	Fri Aug 01 13:01:48 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module vending_machine_tb $end
+$var wire 5 ! acc [4:0] $end
+$var wire 1 " dispense_item_tb $end
+$var wire 1 # dispense_change_5_tb $end
+$var wire 1 $ dispense_change_10_tb $end
+$var reg 1 % clk_tb $end
+$var reg 1 & coin_10_inserted_tb $end
+$var reg 1 ' coin_5_inserted_tb $end
+$var reg 1 ( item_in_stock_tb $end
+$var reg 1 ) reset_tb $end
+$scope module dut $end
+$var wire 1 % clk $end
+$var wire 1 & coin_10_inserted $end
+$var wire 1 ' coin_5_inserted $end
+$var wire 1 ( item_in_stock $end
+$var wire 1 ) reset $end
+$var parameter 2 * IDLE $end
+$var parameter 2 + RETURN $end
+$var parameter 2 , VEND $end
+$var reg 5 - accumulated [4:0] $end
+$var reg 2 . current_state [1:0] $end
+$var reg 1 $ dispense_change_10 $end
+$var reg 1 # dispense_change_5 $end
+$var reg 1 " dispense_item $end
+$var reg 2 / next_state [1:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1 ,
+b10 +
+b0 *
+$end
+#0
+$dumpvars
+b0 /
+b0 .
+b0 -
+1)
+1(
+0'
+0&
+0%
+0$
+0#
+0"
+b0 !
+$end
+#5000
+1%
+#10000
+0%
+#15000
+1%
+#20000
+0%
+0)
+#25000
+1%
+#30000
+0%
+1&
+#35000
+b1010 !
+b1010 -
+1%
+#40000
+0%
+1'
+0&
+#45000
+b1 /
+b1111 !
+b1111 -
+1%
+#50000
+0%
+0'
+#55000
+b0 /
+1"
+b1 .
+1%
+#60000
+0%
+#65000
+0"
+b0 !
+b0 -
+b0 .
+1%
+#70000
+0%
+1&
+#75000
+b1010 !
+b1010 -
+1%
+#80000
+0%
+1&
+#85000
+b1 /
+b10100 !
+b10100 -
+1%
+#90000
+0%
+0&
+#95000
+b0 /
+1#
+1"
+b1 .
+1%
+#100000
+0%
+#105000
+0#
+0"
+b0 !
+b0 -
+b0 .
+1%
+#110000
+0%
+1'
+0(
+#115000
+b101 !
+b101 -
+1%
+#120000
+0%
+1&
+0'
+#125000
+b10 /
+b1111 !
+b1111 -
+1%
+#130000
+0%
+0&
+#135000
+b0 /
+1$
+1#
+b10 .
+1%
+#140000
+0%
+#145000
+0$
+0#
+b0 !
+b0 -
+b0 .
+1%
+#150000
+0%
